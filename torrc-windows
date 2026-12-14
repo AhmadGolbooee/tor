@@ -69,9 +69,9 @@ SocksTimeout 120
 # set's window is full, then exactly like mode 5 (fastest set only).
 ConfluxNumSets 32
 ConfluxNumLinkedSets 32
-ConfluxNumLegs 4
+ConfluxNumLegs 2
 ConfluxSetSelection 4
-ConfluxProbeInterval 120
+ConfluxProbeInterval 60
 # Refresh the sliding window every N seconds (the last ConfluxProbeInterval
 # seconds are split into buckets of this length) so the weights/ranking react
 # this fast. Smaller = faster but noisier. 0 = one bucket covering the whole
@@ -88,7 +88,7 @@ ConfluxProbeMinBytes 32768
 # file, use a target such as:
 #   Log [confluxmthr]notice file conflux-probe.log
 ConfluxProbeLog 0
-ConfluxSetRttPct 25
+ConfluxSetRttPct 10
 # With more than two legs per set (ConfluxNumLegs above), upstream's conflux
 # scheduler wants cfx_drain_pct 100 so a leg can be switched away from as soon
 # as its in-flight data drains; otherwise switching is blocked.
